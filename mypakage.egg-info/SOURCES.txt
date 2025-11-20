@@ -1,0 +1,9 @@
+README.md
+setup.py
+mypakage/__init__.py
+mypakage/myModule.py
+mypakage.egg-info/PKG-INFO
+mypakage.egg-info/SOURCES.txt
+mypakage.egg-info/dependency_links.txt
+mypakage.egg-info/top_level.txt
+test/test.py
